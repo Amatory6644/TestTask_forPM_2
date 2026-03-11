@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.example.feature_login"
-    compileSdk = 36
+    compileSdk = 34
 
     defaultConfig {
         minSdk = 30
